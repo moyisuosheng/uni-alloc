@@ -1,6 +1,7 @@
 {
-  "name": "china-map-app",
-  "version": "1.0.0",
+  "name": "uni-alloc",
+  "private": true,
+  "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -8,12 +9,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.4.0",
-    "echarts": "^5.4.3"
+    "vue": "^3.5.24"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.0.0",
-    "vite": "^5.0.0"
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.2.4"
   }
 }
-
